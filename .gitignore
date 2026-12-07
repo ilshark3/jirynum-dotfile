@@ -1,0 +1,40 @@
+# 1. Ignorer tout par défaut
+*
+
+# 2. Ne pas ignorer le .gitignore lui-même
+!.gitignore
+
+# 3. Autoriser vos dossiers de configuration
+!hypr/
+!hypr/**
+
+!fish/
+!fish/**
+
+!kitty/
+!kitty/**
+
+!quickshell/
+!quickshell/**
+
+!cava/
+!cava/**
+
+!matugen/
+!matugen/**
+
+!gtk-3.0/
+!gtk-3.0/**
+
+!gtk-4.0/
+!gtk-4.0/**
+
+# 4. Autoriser vos fichiers à la racine de .config
+!ControlPanel.qml
+!starship.toml
+!dolphinrc
+
+# 5. Exclure les fichiers temporaires ou auto-générés
+*.log
+*.cache
+fish_variables
