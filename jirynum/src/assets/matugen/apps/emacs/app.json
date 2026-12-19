@@ -1,0 +1,43 @@
+{
+  "name": "Emacs",
+  "category": "editors",
+  "icon": "",
+  "hint": "emacs",
+  "detect": {
+    "bin": [
+      "emacs"
+    ]
+  },
+  "templates": [
+    {
+      "input": "jirynum-theme.el",
+      "output": "$XDG_CONFIG_HOME/emacs/jirynum-theme.el",
+      "when": {
+        "path": [
+          "$XDG_CONFIG_HOME/emacs"
+        ]
+      }
+    },
+    {
+      "input": "jirynum-theme.el",
+      "output": "$HOME/.emacs.d/jirynum-theme.el",
+      "when": {
+        "path": [
+          "$HOME/.emacs.d"
+        ]
+      }
+    },
+    {
+      "input": "jirynum-theme.el",
+      "output": "$XDG_CONFIG_HOME/doom/themes/jirynum-theme.el",
+      "when": {
+        "path": [
+          "$XDG_CONFIG_HOME/doom"
+        ]
+      }
+    }
+  ],
+  "reload": [
+    "command -v emacsclient >/dev/null 2>&1 && timeout 3 emacsclient -e \"(when (custom-theme-enabled-p 'jirynum) (load-theme 'jirynum t))\" >/dev/null 2>&1; true"
+  ]
+}

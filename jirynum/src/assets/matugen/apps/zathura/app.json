@@ -1,0 +1,25 @@
+{
+  "name": "Zathura",
+  "category": "tools",
+  "icon": "",
+  "hint": "restart",
+  "detect": {
+    "bin": [
+      "zathura"
+    ]
+  },
+  "templates": [
+    {
+      "input": "jirynum",
+      "output": "$XDG_CONFIG_HOME/zathura/jirynum"
+    }
+  ],
+  "integrate": [
+    {
+      "type": "line",
+      "file": "$XDG_CONFIG_HOME/zathura/zathurarc",
+      "line": "include jirynum",
+      "create": true
+    }
+  ]
+}

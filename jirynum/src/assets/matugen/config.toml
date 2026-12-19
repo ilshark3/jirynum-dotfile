@@ -1,0 +1,6 @@
+[config]
+reload_apps = false
+
+[templates.quickshell]
+input_path = "templates/jirynum_matugen_colors.json.template"
+output_path = "~/.local/state/jirynum/qs_colors.json"

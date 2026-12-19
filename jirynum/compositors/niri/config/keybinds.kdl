@@ -1,0 +1,79 @@
+binds {
+    Mod+Return { spawn "kitty"; }
+    Mod+F { spawn "firefox"; }
+    Mod+E { spawn "ski"; }
+    Mod+Backspace { toggle-overview; }
+    Mod+Q { close-window; }
+    Mod+Alt+F { maximize-window-to-edges; }
+    Mod+Shift+F { toggle-window-floating; }
+
+    XF86MonBrightnessDown { spawn "jirynum" "brightness" "lower"; }
+    XF86MonBrightnessUp { spawn "jirynum" "brightness" "raise"; }
+
+    Print { spawn "jirynum" "screenshot"; }
+    Shift+Print { spawn "jirynum" "screenshot" "--edit"; }
+    Super+Print { spawn "jirynum" "screenshot" "--full"; }
+    Super+Shift+Print { spawn "jirynum" "screenshot" "--full" "--edit"; }
+
+    XF86PowerOff { spawn "jirynum" "lock"; }
+    Mod+L { spawn "jirynum" "lock"; }
+
+    Mod+Space { spawn "playerctl" "play-pause"; }
+    XF86AudioPause { spawn "playerctl" "play-pause"; }
+    XF86AudioPlay { spawn "playerctl" "play-pause"; }
+    XF86AudioPrev { spawn "playerctl" "previous"; }
+    XF86AudioNext { spawn "playerctl" "next"; }
+    XF86AudioMicMute { spawn "jirynum" "volume" "mic-toggle"; }
+    XF86AudioMute { spawn "jirynum" "volume" "mute-toggle"; }
+    XF86AudioLowerVolume { spawn "jirynum" "volume" "lower"; }
+    XF86AudioRaiseVolume { spawn "jirynum" "volume" "raise"; }
+
+    Mod+R { spawn "jirynum" "reload"; }
+    Mod+C { spawn "jirynum" "msg" "toggle" "clipboard"; }
+    Mod+D { spawn "jirynum" "msg" "toggle" "launcher"; }
+    Mod+M { spawn "jirynum" "msg" "toggle" "music"; }
+    Mod+B { spawn "jirynum" "msg" "toggle" "system"; }
+    Mod+W { spawn "jirynum" "msg" "toggle" "wallpaper"; }
+    Mod+S { spawn "jirynum" "msg" "toggle" "calendar"; }
+    Mod+N { spawn "jirynum" "msg" "toggle" "network"; }
+    Mod+V { spawn "jirynum" "msg" "toggle" "volume"; }
+    Mod+H { spawn "jirynum" "msg" "toggle" "settings"; }
+    Mod+A { spawn "jirynum" "msg" "bar" "autohide"; }
+
+    Mod+Left { focus-column-left; }
+    Mod+Right { focus-column-right; }
+    Mod+Up { focus-window-or-workspace-up; }
+    Mod+Down { focus-window-or-workspace-down; }
+
+    Mod+Ctrl+Left { move-column-left; }
+    Mod+Ctrl+Right { move-column-right; }
+    Mod+Ctrl+Up { move-column-to-workspace-up; }
+    Mod+Ctrl+Down { move-column-to-workspace-down; }
+
+    Mod+Shift+Left { set-column-width "-5%"; }
+    Mod+Shift+Right { set-column-width "+5%"; }
+    Mod+Shift+Up { set-window-height "-5%"; }
+    Mod+Shift+Down { set-window-height "+5%"; }
+
+    Mod+1 { spawn "jirynum" "msg" "workspace" "1"; }
+    Mod+2 { spawn "jirynum" "msg" "workspace" "2"; }
+    Mod+3 { spawn "jirynum" "msg" "workspace" "3"; }
+    Mod+4 { spawn "jirynum" "msg" "workspace" "4"; }
+    Mod+5 { spawn "jirynum" "msg" "workspace" "5"; }
+    Mod+6 { spawn "jirynum" "msg" "workspace" "6"; }
+    Mod+7 { spawn "jirynum" "msg" "workspace" "7"; }
+    Mod+8 { spawn "jirynum" "msg" "workspace" "8"; }
+    Mod+9 { spawn "jirynum" "msg" "workspace" "9"; }
+    Mod+0 { spawn "jirynum" "msg" "workspace" "10"; }
+
+    Mod+Shift+1 { spawn "jirynum" "msg" "workspace" "1" "move"; }
+    Mod+Shift+2 { spawn "jirynum" "msg" "workspace" "2" "move"; }
+    Mod+Shift+3 { spawn "jirynum" "msg" "workspace" "3" "move"; }
+    Mod+Shift+4 { spawn "jirynum" "msg" "workspace" "4" "move"; }
+    Mod+Shift+5 { spawn "jirynum" "msg" "workspace" "5" "move"; }
+    Mod+Shift+6 { spawn "jirynum" "msg" "workspace" "6" "move"; }
+    Mod+Shift+7 { spawn "jirynum" "msg" "workspace" "7" "move"; }
+    Mod+Shift+8 { spawn "jirynum" "msg" "workspace" "8" "move"; }
+    Mod+Shift+9 { spawn "jirynum" "msg" "workspace" "9" "move"; }
+    Mod+Shift+0 { spawn "jirynum" "msg" "workspace" "10" "move"; }
+}
