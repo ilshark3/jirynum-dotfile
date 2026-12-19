@@ -1,0 +1,15 @@
+themes {
+    jirynum {
+        fg "{{colors.on_surface.default.hex}}"
+        bg "{{colors.surface_container_high.default.hex}}"
+        black "{{colors.surface_container.default.hex}}"
+        red "{{colors.error.default.hex}}"
+        green "{{colors.term_green.default.hex}}"
+        yellow "{{colors.term_yellow.default.hex}}"
+        blue "{{colors.term_blue.default.hex}}"
+        magenta "{{colors.term_magenta.default.hex}}"
+        cyan "{{colors.term_cyan.default.hex}}"
+        white "{{colors.on_surface_variant.default.hex}}"
+        orange "{{colors.tertiary_fixed_dim.default.hex}}"
+    }
+}

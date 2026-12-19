@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Logo Jirynum : un « J » en crochet sur une orbite inclinée -->
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <g fill="#000000">
+    <!-- orbite -->
+    <path fill-rule="evenodd" d="M512 210c-250 0-430 135-430 302s180 302 430 302 430-135 430-302-180-302-430-302zm0 60c214 0 370 108 370 242S726 754 512 754 142 646 142 512s156-242 370-242z" transform="rotate(-28 512 512)"/>
+    <!-- J -->
+    <path d="M590 150h120v430c0 170-100 270-250 270-120 0-205-62-240-170l112-42c20 62 65 98 128 98 78 0 130-52 130-160V150z"/>
+    <!-- point -->
+    <circle cx="845" cy="300" r="62"/>
+  </g>
+</svg>

@@ -29,6 +29,12 @@
 !gtk-4.0/
 !gtk-4.0/**
 
+!jirynum/
+!jirynum/**
+
+!jirynum-helpers/
+!jirynum-helpers/**
+
 # 4. Autoriser vos fichiers à la racine de .config
 !ControlPanel.qml
 !starship.toml
@@ -38,3 +44,10 @@
 *.log
 *.cache
 fish_variables
+
+# 6. Jirynum : données personnelles et fichiers générés, jamais publiés
+settings.json
+games.json
+jirynum/libexec/
+jirynum-helpers/**/target/
+*.bak
