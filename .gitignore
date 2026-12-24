@@ -35,6 +35,9 @@
 !jirynum-helpers/
 !jirynum-helpers/**
 
+!qt6ct/
+!qt6ct/**
+
 # 4. Autoriser vos fichiers à la racine de .config
 !ControlPanel.qml
 !starship.toml
